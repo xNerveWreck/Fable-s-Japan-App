@@ -1,8 +1,10 @@
 # AGENTS.md — Tabi (旅), project-local rules
 
 Scoped to THIS repo only. The owner's universal working-style rules live at
-`C:\Users\xlr86\Documents\CS50x Vault\AGENTS.md` — read that first in any desktop
-session; never copy universal rules here or project rules there.
+`C:\Users\xlr86\.claude\CLAUDE.md` (auto-loads in desktop sessions since 2026-08-03;
+the old vault AGENTS.md is retired — cloud sessions won't have the global file, so
+this repo's CLAUDE.md remains the session authority there); never copy universal
+rules here or project rules there.
 
 **CLAUDE.md remains the authoritative session protocol for this repo** (web
 SessionStart hook, `/pickup`, the full wrap-up, the Stop hook). This file adds
